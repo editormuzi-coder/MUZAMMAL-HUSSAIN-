@@ -29,3 +29,18 @@ Learning, experimenting, building, and improving every day.
 ### 🤝 Let's Connect
 
 Thanks for visiting my profile!
+
+
+
+---
+
+### 💻 Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,git,github,vscode,androidstudio" />
+</p>
+
+### 📈 Growth Mindset
+
+Always learning, exploring new technologies, and building better projects.
+
